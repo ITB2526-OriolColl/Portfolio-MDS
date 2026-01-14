@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberAdmin - Portfolio</title>
+  <link rel="stylesheet" href="css/estilos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;500&family=Orbitron:wght@400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+  <div class="header-container">
+    <div class="logo">
+      <a href="index.html" style="text-decoration: none; color: inherit;">
+        ORIOL COLL <span style="color: #555;">|</span> ASIX
+      </a>
+    </div>
+
+    <nav class="header-nav">
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li class="dropdown">
+          <a href="#proyectos" class="dropbtn">Proyectos ▾</a>
+          <div class="dropdown-content">
+            <a href="proyecto-cisco.html">Redes (Cisco)</a>
+            <a href="proyecto-linux.html">Hardening (Linux)</a>
+              <a href="proyectos-cartelera.html">Otros</a>
+          </div>
+        </li>
+        <li><a href="mailto:oriol.coll.7e9@itb.cat" class="btn-contact-nav">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <main>
+   <section class="hero">
+  <div class="code-bg" id="code-bg"></div>
+
+  <div class="scanline"></div>
+
+ <div class="hero-overlay">
+  <h1><span class="brand">CyberAdmin</span> <span class="subtitle">Mi Portfolio</span></h1>
+  <p class="hero-tagline">Administración de Sistemas • Redes • Seguridad</p>
+
+  <a href="proyectos-cartelera.html">
+    <button class="cta-button">Explorar Proyectos</button>
+  </a>
+</div>
+</section>
+
+    <section class="projects">
+  <div class="projects-header">
+    <h2><span class="pulse">●</span> Repositorio de Proyectos</h2>
+  </div>
+
+  <div class="projects-grid">
+    <article class="project-card">
+      <div class="project-terminal-bar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="terminal-title">infraestructura_red.pka</span>
+      </div>
+
+      <a href="proyecto-cisco.html" class="project-main-link">
+        <div class="img-container">
+          <img src="img/Cisco.png" alt="Infraestructura de Red Segura">
+          <div class="img-overlay">Explorar Topología</div>
+        </div>
+      </a>
+
+      <div class="project-info">
+        <h3><a href="proyecto-cisco.html">Diseño de Red Corporativa Segura</a></h3>
+        <p>Configuración integral de switches y routers Cisco. Implementación de segmentación por VLANs, protocolos OSPF y listas de control de acceso (ACL) para proteger el tráfico interno.</p>
+        <div class="tech-stack">
+          <span>Cisco IOS</span>
+          <span>VLANs</span>
+          <span>Routing</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-terminal-bar">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+        <span class="terminal-title">hardening_linux.sh</span>
+      </div>
+
+      <a href="proyecto-linux.html" class="project-main-link">
+        <div class="img-container">
+          <img src="img/Linux.png" alt="Bastionado de Servidores">
+          <div class="img-overlay">Ver Documentación</div>
+        </div>
+      </a>
+
+      <div class="project-info">
+        <h3><a href="proyecto-linux.html">Seguridad y Hardening en Linux</a></h3>
+        <p>Auditoría y securización de servidores Debian/Ubuntu. Incluye configuración de Firewalls perimetrales, gestión de políticas de contraseñas y monitorización de logs para detección de intrusos.</p>
+        <div class="tech-stack">
+          <span>Bash</span>
+          <span>UFW/Fail2Ban</span>
+          <span>Security</span>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+
+  </main>
+
+  <section class="skills">
+    <h3><span class="code-color">02.</span> Tecnologías y Herramientas</h3>
+    <div class="skills-container">
+        <div class="skill-tag">Linux (Debian/Ubuntu)</div>
+        <div class="skill-tag">Cisco IOS</div>
+        <div class="skill-tag">Administración SQL</div>
+        <div class="skill-tag">Virtualización (Proxmox/VMware)</div>
+        <div class="skill-tag">Scripting (Bash)</div>
+        <div class="skill-tag">Seguridad Perimetral</div>
+        <div class="skill-tag">Python</div>
+    </div>
+
+</section>
+
+
+
+  <footer>
+    © 2025 CyberAdmin - Administrador de Sistemas y Redes
+  </footer>
+   <script src="js/scripts.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
